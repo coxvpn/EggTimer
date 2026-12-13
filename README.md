@@ -1,3 +1,4 @@
+<img width="591" height="1280" alt="photo_2026-12-13_18-00-47" src="https://github.com/user-attachments/assets/4b457b4e-b003-4365-b5a1-95442c489613" />
 # تایمر تخم‌مرغ (EggTimer)
 
 برنامه‌ی اندروید فارسی برای آب‌پز کردن تخم‌مرغ، بدون تبلیغ و بدون اینترنت.
